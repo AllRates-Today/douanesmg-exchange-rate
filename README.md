@@ -32,28 +32,28 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-23 by Direction Générale des Douanes de Madagascar — 18 rates. Updated 2026-11-25.</summary>
+<summary>Table as text: published 2026-11-30 by Direction Générale des Douanes de Madagascar — 18 rates. Updated 2026-11-30.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | MGA | weekly | 3135.98 |
-| CAD | MGA | weekly | 3221.37 |
-| CHF | MGA | weekly | 5523.44 |
+| AUD | MGA | weekly | 3070.42 |
+| CAD | MGA | weekly | 3194.65 |
+| CHF | MGA | weekly | 5430.66 |
 | CNY | MGA | weekly | 685.29 |
-| DJF | MGA | weekly | 25.67 |
-| DKK | MGA | weekly | 681.11 |
-| EUR | MGA | weekly | 5026.29 |
-| GBP | MGA | weekly | 6094.46 |
-| HKD | MGA | weekly | 582.75 |
-| INR | MGA | weekly | 48.65 |
-| JPY | MGA | weekly | 28.76 |
-| MUR | MGA | weekly | 96.74 |
-| NOK | MGA | weekly | 481.48 |
-| NZD | MGA | weekly | 2553.95 |
-| SEK | MGA | weekly | 461.52 |
-| SGD | MGA | weekly | 3564.11 |
-| USD | MGA | weekly | 4571.41 |
-| ZAR | MGA | weekly | 275.6 |
+| DJF | MGA | weekly | 25.66 |
+| DKK | MGA | weekly | 671.5 |
+| EUR | MGA | weekly | 4973.69 |
+| GBP | MGA | weekly | 6014.02 |
+| HKD | MGA | weekly | 582.59 |
+| INR | MGA | weekly | 48.95 |
+| JPY | MGA | weekly | 28.67 |
+| MUR | MGA | weekly | 96.33 |
+| NOK | MGA | weekly | 472.4 |
+| NZD | MGA | weekly | 2516.61 |
+| SEK | MGA | weekly | 450.58 |
+| SGD | MGA | weekly | 3543.73 |
+| USD | MGA | weekly | 4570.17 |
+| ZAR | MGA | weekly | 266.53 |
 
 </details>
 
